@@ -1,0 +1,119 @@
+.register-container{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    border:2px solid #ccc;
+    border-radius: 10px;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.register-left-container{
+    display: flex;
+    flex: 3;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    row-gap: 0px;
+    color: white;
+    background: linear-gradient(#598ef1,#1f2666);
+    border-radius: 15px;
+    padding-left: 50px;
+}
+.register-right-container{
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    padding-left: 6rem;
+    background-color: #ffffff;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    justify-content: center;
+    align-items: flex-start;
+    color: black;
+}
+.register-right-container p{
+    font-size:10px;
+}
+
+.register-name{
+    background-color: aliceblue;
+    color: black;
+     border-radius: 10px; 
+    padding: 5px;
+    margin-bottom: 5px;
+}
+.register-email{
+    background-color: aliceblue;
+    color: black;
+     border-radius: 10px; 
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+}
+.password{
+    background-color: aliceblue;
+    color: black;
+    
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+}
+
+.register-confirm-password{
+    background-color: aliceblue;
+    color: black;
+    border-radius: 10px; 
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+.register-left-container h3{
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+}
+.register-right-container h3, .register-right-container p{
+    margin: 0;
+}
+
+.register-button{
+    margin: 10px;
+    width: 100%;
+    background-color: rgb(27, 10, 122);
+    color:white;
+    border-radius: 5px;
+    border:none;
+}
+
+.Google-button{
+    margin: 10px;
+    width: 40%;
+    background-color: white;
+    border-radius: 15px;
+    color: black;
+    border-color: black;
+
+}
+
+.Apple-button{
+    margin: 10px;
+    width: 40%;
+    background-color: white;
+    border-radius: 15px;
+    color: rgb(0, 0, 0);
+    border-color: black;
+}
+.seperator{
+    width:6rem;
+    height:1px;
+    margin-left: 2px;
+    margin-right:2px;
+    background-color: black;
+}
+.seperator-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}

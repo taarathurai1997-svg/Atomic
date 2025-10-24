@@ -1,0 +1,31 @@
+.searchbar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Style the input inside SearchBar */
+.searchbar .input,
+.searchbar input {
+  padding: 8px;
+  border: 2px solid blue;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 150px;
+}
+
+/* Style the button inside SearchBar */
+.searchbar .button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.searchbar .button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,30 @@
+.footer{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:2rem 0;
+background-color: black;
+width: 100%;
+color:white;
+bottom:0;
+left:0;
+padding: 0 10 px;
+position:absolute;
+}
+
+.footer-logo{
+    padding:0.5 rem 1rem;
+    background-color: white;
+    color: black;
+    border-radius: 0.5rem; 
+    margin-left: 1rem;   
+}
+
+.footer-right{
+    display:flex;
+    align-items: space-between;
+    align-items:center;
+    column-gap: 10px;
+    margin-right:1rem;
+    column-gap: 1rem;
+}

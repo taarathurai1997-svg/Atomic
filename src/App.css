@@ -1,0 +1,46 @@
+/* Full-page centering */
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  inset: 0;
+  position: absolute;
+  overflow: hidden;
+  justify-content: center;
+}
+
+/* Button */
+.app-button {
+  border: 4px solid rgb(10, 24, 224);
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* Input outside SearchBar */
+.app-input {
+  height: 30px;
+  border-radius: 5px;
+  border: 2px solid green;
+  padding: 5px;
+  width: 250px;
+}
+
+/* SearchBar container */
+.searchbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* SearchBar's input */
+.app-searchbar {
+  padding: 5px;
+  border-radius: 5px;
+  border: 2px solid #888;
+  width: 250px;
+}
